@@ -1,4 +1,4 @@
-  📱 Prototipo de App Cinepolis Arg en Figma
+__#📱 Prototipo de App Cinepolis Arg en Figma__
 
 Este proyecto es un prototipo funcional diseñado en Figma como parte de mi portafolio de diseño UX/UI. El objetivo fue explorar el diseño de interfaces, flujos de usuario y experiencia de navegación en una aplicación móvil.
 
