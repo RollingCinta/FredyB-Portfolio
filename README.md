@@ -28,4 +28,5 @@ Principios de UX/UI Design aplicados a la navegación y la estética visual.
 
 📌 Nota
 
-Este prototipo es una propuesta conceptual y forma parte de mi portafolio personal. No es un producto comercial ni está vinculado a una empresa.# FredyB-Portfolio
+Este prototipo es una propuesta conceptual y forma parte de mi portafolio personal. No es un producto comercial ni está vinculado a una empresa.
+# FredyB-Portfolio
